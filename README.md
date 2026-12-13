@@ -1,6 +1,6 @@
-## Release v2.10.11 · 20 November 2026
+## Release v2.11.2 · 13 December 2026
 
-Published the latest approved review in the app. Updated progress, clinical reference display, evidence wording, timeline and version history. Data completeness limitations are explicit. Rollback branch `backup/pre-2026-11-20-review`. Earlier release entries below are historical.
+Published the 13 December three-file CGM review in app v2.11.2. The Clarity summary stays separate from a sensitivity check for the user-identified 3 December overnight sensor failure. Meal-log mismatches and incomplete coverage are explicit. No dosing logic changed. Rollback branch `backup/pre-v2.11.2-dec13-review`. Raw exports remain private in Drive.
 
 ## v2.10.8 - CGM review update, 2 November 2026
 
@@ -23,13 +23,14 @@ Meal logging now records the Dexcom trend arrow alongside current glucose. This 
 Live GitHub Pages app for cloud-synced meal and insulin logging, personalised Dexcom review history and Smart Food nutrition lookup.
 
 ## Live version
-- v2.9.0 is the current production version on the repository root.
+- Every production release requires a pre-release rollback branch, private source-review archive, refreshed Google Drive production mirror, dated full-repository ZIP, updated manifest/recovery notes and live-page verification before completion.
+- v2.11.2 is the current production version on the repository root.
 - The app uses four compact main destinations: Meal, CGM, Foods and More. Meal remains the default view.
 - Supabase is the source of truth when signed in.
 - Browser storage is used only as an offline queue/cache for unsynced changes.
 - Automatic sync runs at sign-in, app focus/return, reconnect and every 60 seconds while open.
 - CSV export remains available as a user-controlled backup/export option.
-- The 29 Aug 2026 complete 3-file CGM review is the latest verified progress snapshot.
+- The 13 Dec 2026 complete 3-file CGM review is the latest verified progress snapshot.
 
 ## Favourite persistence fix v2.4.8
 - Fixed a bug where tapping Favourite changed the value but the general food save path restored the previous favourite state.
