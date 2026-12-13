@@ -1,6 +1,6 @@
-## Release v2.10.11 · 20 November 2026
+## Release v2.11.2 · 13 December 2026
 
-Published the latest approved review in the app. Updated progress, clinical reference display, evidence wording, timeline and version history. Data completeness limitations are explicit. Rollback branch `backup/pre-2026-11-20-review`. Earlier release entries below are historical.
+Published the 13 December three-file CGM review in app v2.11.2. The Clarity summary stays separate from a sensitivity check for the user-identified 3 December overnight sensor failure. Meal-log mismatches and incomplete coverage are explicit. No dosing logic changed. Rollback branch `backup/pre-v2.11.2-dec13-review`. Raw exports remain private in Drive.
 
 ## v2.10.8 - CGM review update, 2 November 2026
 
