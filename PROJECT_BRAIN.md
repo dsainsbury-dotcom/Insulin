@@ -1,6 +1,6 @@
-## Release v2.10.11 · 20 November 2026
+## Release v2.11.2 · 13 December 2026
 
-Published the latest approved review in the app. Updated progress, clinical reference display, evidence wording, timeline and version history. Data completeness limitations are explicit. Rollback branch `backup/pre-2026-11-20-review`. Earlier release entries below are historical.
+Published the 13 December three-file CGM review in app v2.11.2. The Clarity summary stays separate from a sensitivity check for the user-identified 3 December overnight sensor failure. Meal-log mismatches and incomplete coverage are explicit. No dosing logic changed. Rollback branch `backup/pre-v2.11.2-dec13-review`. Raw exports remain private in Drive.
 
 ## v2.10.8 - CGM review update, 2 November 2026
 
@@ -10,10 +10,13 @@ Rollback: `backup/pre-v2.10.8-cgm-review-2026-11-02`. Older entries below retain
 # PROJECT_BRAIN
 
 ## Purpose
+Every published version must receive a rollback branch, private source-review archive, refreshed Google Drive source mirror, dated full-repository ZIP, updated manifest/recovery notes and a live-page check. Treat backup completion as a release gate.
+
 This repository is the authoritative source for Darren's personal CGM/meal-analysis app. A fresh developer or AI agent should be able to continue the project from this repository without relying on an old chat thread.
 
 ## Current production state
-- Current production release: v2.9.0.
+- The 13 Dec 2026 production review is app v2.11.2. The approved sensitivity check excludes only the identified 3 Dec overnight sensor-failure interval; original Clarity metrics remain visible. No meal-dose or cloud-sync logic changed.
+- Current production release: v2.11.2.
 - Live app entry point: `index.html` on `main` via GitHub Pages.
 - `smart-meal.html` contains the Smart Meal Assistant test/standalone implementation.
 - Supabase is the cloud source of truth for meal and food-library data when signed in.
