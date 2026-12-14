@@ -1,6 +1,6 @@
 {
   "source": "Official M&S UK Food Catalogue",
-  "generatedAt": "2026-12-13T20:08:43.825279+00:00",
+  "generatedAt": "2026-12-14T23:00:18.727357+00:00",
   "coverage": "Selected ready-to-cook, bakery and food-on-the-move products",
   "products": [
     {
@@ -14,7 +14,7 @@
       "protein100": 8.6,
       "kcal100": 346.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273805",
-      "checkedAt": "2026-12-13T20:08:29.260282+00:00"
+      "checkedAt": "2026-12-14T23:00:09.632652+00:00"
     },
     {
       "id": "61271461",
@@ -27,7 +27,7 @@
       "protein100": 10.9,
       "kcal100": 209.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271461",
-      "checkedAt": "2026-12-13T20:08:26.406340+00:00"
+      "checkedAt": "2026-12-14T23:00:07.474169+00:00"
     },
     {
       "id": "60784816",
@@ -40,7 +40,7 @@
       "protein100": 5.6,
       "kcal100": 355.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60784816",
-      "checkedAt": "2026-12-13T20:07:53.138219+00:00"
+      "checkedAt": "2026-12-14T22:59:47.534885+00:00"
     },
     {
       "id": "60733317",
@@ -66,7 +66,7 @@
       "protein100": 1.2,
       "kcal100": 348.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60061823",
-      "checkedAt": "2026-12-13T20:07:31.309048+00:00"
+      "checkedAt": "2026-12-14T22:59:33.694902+00:00"
     },
     {
       "id": "60774862",
@@ -79,7 +79,7 @@
       "protein100": 7.4,
       "kcal100": 377.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60774862",
-      "checkedAt": "2026-12-13T20:07:51.823699+00:00"
+      "checkedAt": "2026-12-14T22:59:47.166394+00:00"
     },
     {
       "id": "21061823",
@@ -92,7 +92,7 @@
       "protein100": 4.4,
       "kcal100": 388.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21061823",
-      "checkedAt": "2026-12-13T20:07:28.830098+00:00"
+      "checkedAt": "2026-12-14T22:59:32.948171+00:00"
     },
     {
       "id": "60774723",
@@ -105,7 +105,7 @@
       "protein100": 5.7,
       "kcal100": 454.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60774723",
-      "checkedAt": "2026-12-13T20:07:51.545947+00:00"
+      "checkedAt": "2026-12-14T22:59:46.674191+00:00"
     },
     {
       "id": "60797091",
@@ -118,7 +118,7 @@
       "protein100": 12.9,
       "kcal100": 505.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60797091",
-      "checkedAt": "2026-12-13T20:07:56.504836+00:00"
+      "checkedAt": "2026-12-14T22:59:49.234001+00:00"
     },
     {
       "id": "61282754",
@@ -131,7 +131,7 @@
       "protein100": 3.4,
       "kcal100": 396.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282754",
-      "checkedAt": "2026-12-13T20:08:42.464712+00:00"
+      "checkedAt": "2026-12-14T23:00:17.734029+00:00"
     },
     {
       "id": "61282752",
@@ -144,7 +144,7 @@
       "protein100": 3.4,
       "kcal100": 396.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282752",
-      "checkedAt": "2026-12-13T20:08:42.389563+00:00"
+      "checkedAt": "2026-12-14T23:00:17.637651+00:00"
     },
     {
       "id": "61279253",
@@ -157,7 +157,7 @@
       "protein100": 1.6,
       "kcal100": 95.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279253",
-      "checkedAt": "2026-12-13T20:08:35.531376+00:00"
+      "checkedAt": "2026-12-14T23:00:13.284493+00:00"
     },
     {
       "id": "61268589",
@@ -170,7 +170,7 @@
       "protein100": 6.1,
       "kcal100": 201.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268589",
-      "checkedAt": "2026-12-13T20:08:15.170794+00:00"
+      "checkedAt": "2026-12-14T23:00:00.262381+00:00"
     },
     {
       "id": "61278118",
@@ -183,7 +183,7 @@
       "protein100": 2.1,
       "kcal100": 98.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278118",
-      "checkedAt": "2026-12-13T20:08:32.306640+00:00"
+      "checkedAt": "2026-12-14T23:00:10.975517+00:00"
     },
     {
       "id": "60769934",
@@ -196,7 +196,7 @@
       "protein100": 8.7,
       "kcal100": 269.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60769934",
-      "checkedAt": "2026-12-13T20:07:50.586250+00:00"
+      "checkedAt": "2026-12-14T22:59:46.268289+00:00"
     },
     {
       "id": "60760243",
@@ -209,7 +209,7 @@
       "protein100": 3.7,
       "kcal100": 367.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60760243",
-      "checkedAt": "2026-12-13T20:07:48.429924+00:00"
+      "checkedAt": "2026-12-14T22:59:44.910494+00:00"
     },
     {
       "id": "60779924",
@@ -222,7 +222,7 @@
       "protein100": 3.4,
       "kcal100": 475.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60779924",
-      "checkedAt": "2026-12-13T20:07:52.493978+00:00"
+      "checkedAt": "2026-12-14T22:59:47.118125+00:00"
     },
     {
       "id": "61278020",
@@ -235,7 +235,7 @@
       "protein100": 1.5,
       "kcal100": 102.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278020",
-      "checkedAt": "2026-12-13T20:08:30.614218+00:00"
+      "checkedAt": "2026-12-14T23:00:10.450873+00:00"
     },
     {
       "id": "61278121",
@@ -248,7 +248,7 @@
       "protein100": 1.5,
       "kcal100": 110.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278121",
-      "checkedAt": "2026-12-13T20:08:33.044836+00:00"
+      "checkedAt": "2026-12-14T23:00:12.424957+00:00"
     },
     {
       "id": "21000017",
@@ -261,7 +261,7 @@
       "protein100": 2.1,
       "kcal100": 153.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21000017",
-      "checkedAt": "2026-12-13T20:07:24.772517+00:00"
+      "checkedAt": "2026-12-14T22:59:30.585000+00:00"
     },
     {
       "id": "61285843",
@@ -274,7 +274,7 @@
       "protein100": 4.0,
       "kcal100": 412.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61285843",
-      "checkedAt": "2026-12-13T20:08:43.183258+00:00"
+      "checkedAt": "2026-12-14T23:00:18.291637+00:00"
     },
     {
       "id": "61216281",
@@ -300,7 +300,7 @@
       "protein100": 6.8,
       "kcal100": 122.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268753",
-      "checkedAt": "2026-12-13T20:08:18.106564+00:00"
+      "checkedAt": "2026-12-14T23:00:01.670434+00:00"
     },
     {
       "id": "61270562",
@@ -313,7 +313,7 @@
       "protein100": 13.4,
       "kcal100": 427.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270562",
-      "checkedAt": "2026-12-13T20:08:22.497086+00:00"
+      "checkedAt": "2026-12-14T23:00:05.334167+00:00"
     },
     {
       "id": "60796600",
@@ -326,7 +326,7 @@
       "protein100": 9.3,
       "kcal100": 157.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60796600",
-      "checkedAt": "2026-12-13T20:07:56.257137+00:00"
+      "checkedAt": "2026-12-14T22:59:48.932685+00:00"
     },
     {
       "id": "60917048",
@@ -339,7 +339,7 @@
       "protein100": 0.8,
       "kcal100": 57.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60917048",
-      "checkedAt": "2026-12-13T20:07:56.932274+00:00"
+      "checkedAt": "2026-12-14T22:59:49.345159+00:00"
     },
     {
       "id": "21000165",
@@ -352,7 +352,7 @@
       "protein100": 1.2,
       "kcal100": 62.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21000165",
-      "checkedAt": "2026-12-13T20:07:25.521303+00:00"
+      "checkedAt": "2026-12-14T22:59:30.630293+00:00"
     },
     {
       "id": "61271455",
@@ -365,7 +365,7 @@
       "protein100": 9.3,
       "kcal100": 265.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271455",
-      "checkedAt": "2026-12-13T20:08:24.709681+00:00"
+      "checkedAt": "2026-12-14T23:00:06.600538+00:00"
     },
     {
       "id": "60758841",
@@ -378,7 +378,7 @@
       "protein100": 9.4,
       "kcal100": 281.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60758841",
-      "checkedAt": "2026-12-13T20:07:47.610603+00:00"
+      "checkedAt": "2026-12-14T22:59:44.268596+00:00"
     },
     {
       "id": "61228772",
@@ -391,7 +391,7 @@
       "protein100": 7.8,
       "kcal100": 296.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228772",
-      "checkedAt": "2026-12-13T20:08:07.544251+00:00"
+      "checkedAt": "2026-12-14T22:59:55.611605+00:00"
     },
     {
       "id": "61228773",
@@ -404,7 +404,7 @@
       "protein100": 7.9,
       "kcal100": 296.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228773",
-      "checkedAt": "2026-12-13T20:08:07.725002+00:00"
+      "checkedAt": "2026-12-14T22:59:55.353891+00:00"
     },
     {
       "id": "60764572",
@@ -417,7 +417,7 @@
       "protein100": 5.9,
       "kcal100": 485.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60764572",
-      "checkedAt": "2026-12-13T20:07:50.023025+00:00"
+      "checkedAt": "2026-12-14T22:59:45.714923+00:00"
     },
     {
       "id": "61280943",
@@ -443,7 +443,7 @@
       "protein100": 7.2,
       "kcal100": 108.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278117",
-      "checkedAt": "2026-12-13T20:08:32.061592+00:00"
+      "checkedAt": "2026-12-14T23:00:11.453799+00:00"
     },
     {
       "id": "61268682",
@@ -456,7 +456,7 @@
       "protein100": 3.4,
       "kcal100": 105.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268682",
-      "checkedAt": "2026-12-13T20:08:16.680171+00:00"
+      "checkedAt": "2026-12-14T23:00:01.143360+00:00"
     },
     {
       "id": "60741543",
@@ -469,7 +469,7 @@
       "protein100": 8.2,
       "kcal100": 209.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60741543",
-      "checkedAt": "2026-12-13T20:07:44.452146+00:00"
+      "checkedAt": "2026-12-14T22:59:42.671016+00:00"
     },
     {
       "id": "61219828",
@@ -482,7 +482,7 @@
       "protein100": 2.0,
       "kcal100": 107.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61219828",
-      "checkedAt": "2026-12-13T20:08:05.652230+00:00"
+      "checkedAt": "2026-12-14T22:59:54.095889+00:00"
     },
     {
       "id": "61282711",
@@ -495,7 +495,7 @@
       "protein100": 18.5,
       "kcal100": 197.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282711",
-      "checkedAt": "2026-12-13T20:08:41.183973+00:00"
+      "checkedAt": "2026-12-14T23:00:17.400632+00:00"
     },
     {
       "id": "61279269",
@@ -508,7 +508,7 @@
       "protein100": 7.8,
       "kcal100": 150.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279269",
-      "checkedAt": "2026-12-13T20:08:37.310217+00:00"
+      "checkedAt": "2026-12-14T23:00:14.641186+00:00"
     },
     {
       "id": "61219015",
@@ -521,7 +521,7 @@
       "protein100": 7.3,
       "kcal100": 532.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61219015",
-      "checkedAt": "2026-12-13T20:08:05.065999+00:00"
+      "checkedAt": "2026-12-14T22:59:53.788765+00:00"
     },
     {
       "id": "21002511",
@@ -534,7 +534,7 @@
       "protein100": 1.2,
       "kcal100": 43.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21002511",
-      "checkedAt": "2026-12-13T20:07:26.156043+00:00"
+      "checkedAt": "2026-12-14T22:59:30.885692+00:00"
     },
     {
       "id": "61268596",
@@ -547,7 +547,7 @@
       "protein100": 7.3,
       "kcal100": 209.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268596",
-      "checkedAt": "2026-12-13T20:08:15.608565+00:00"
+      "checkedAt": "2026-12-14T23:00:00.289454+00:00"
     },
     {
       "id": "61268741",
@@ -560,7 +560,7 @@
       "protein100": 7.9,
       "kcal100": 146.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268741",
-      "checkedAt": "2026-12-13T20:08:17.455818+00:00"
+      "checkedAt": "2026-12-14T23:00:01.429655+00:00"
     },
     {
       "id": "60733154",
@@ -586,7 +586,7 @@
       "protein100": 5.3,
       "kcal100": 369.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60765762",
-      "checkedAt": "2026-12-13T20:07:50.234103+00:00"
+      "checkedAt": "2026-12-14T22:59:46.512206+00:00"
     },
     {
       "id": "60758910",
@@ -599,7 +599,7 @@
       "protein100": 13.9,
       "kcal100": 320.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60758910",
-      "checkedAt": "2026-12-13T20:07:48.179469+00:00"
+      "checkedAt": "2026-12-14T22:59:45.000943+00:00"
     },
     {
       "id": "61220325",
@@ -612,7 +612,7 @@
       "protein100": 8.5,
       "kcal100": 169.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61220325",
-      "checkedAt": "2026-12-13T20:08:05.704045+00:00"
+      "checkedAt": "2026-12-14T22:59:54.228159+00:00"
     },
     {
       "id": "60753899",
@@ -625,7 +625,7 @@
       "protein100": 8.9,
       "kcal100": 194.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753899",
-      "checkedAt": "2026-12-13T20:07:47.029597+00:00"
+      "checkedAt": "2026-12-14T22:59:44.104774+00:00"
     },
     {
       "id": "61279268",
@@ -638,7 +638,7 @@
       "protein100": 8.2,
       "kcal100": 136.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279268",
-      "checkedAt": "2026-12-13T20:08:36.945146+00:00"
+      "checkedAt": "2026-12-14T23:00:14.464347+00:00"
     },
     {
       "id": "61282710",
@@ -651,7 +651,7 @@
       "protein100": 23.2,
       "kcal100": 192.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282710",
-      "checkedAt": "2026-12-13T20:08:41.187005+00:00"
+      "checkedAt": "2026-12-14T23:00:17.141595+00:00"
     },
     {
       "id": "61279262",
@@ -664,7 +664,7 @@
       "protein100": 8.6,
       "kcal100": 147.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279262",
-      "checkedAt": "2026-12-13T20:08:36.102601+00:00"
+      "checkedAt": "2026-12-14T23:00:14.026895+00:00"
     },
     {
       "id": "61218250",
@@ -677,7 +677,7 @@
       "protein100": 11.9,
       "kcal100": 266.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218250",
-      "checkedAt": "2026-12-13T20:08:01.849427+00:00"
+      "checkedAt": "2026-12-14T22:59:51.820886+00:00"
     },
     {
       "id": "60740537",
@@ -690,7 +690,7 @@
       "protein100": 12.9,
       "kcal100": 223.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60740537",
-      "checkedAt": "2026-12-13T20:07:44.342839+00:00"
+      "checkedAt": "2026-12-14T22:59:42.106744+00:00"
     },
     {
       "id": "60738895",
@@ -703,7 +703,7 @@
       "protein100": 4.6,
       "kcal100": 173.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60738895",
-      "checkedAt": "2026-12-13T20:07:43.254244+00:00"
+      "checkedAt": "2026-12-14T22:59:41.735398+00:00"
     },
     {
       "id": "61272999",
@@ -716,7 +716,7 @@
       "protein100": 4.8,
       "kcal100": 225.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272999",
-      "checkedAt": "2026-12-13T20:08:27.820154+00:00"
+      "checkedAt": "2026-12-14T23:00:08.611451+00:00"
     },
     {
       "id": "61272780",
@@ -729,7 +729,7 @@
       "protein100": 4.6,
       "kcal100": 460.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272780",
-      "checkedAt": "2026-12-13T20:08:27.409695+00:00"
+      "checkedAt": "2026-12-14T23:00:08.587667+00:00"
     },
     {
       "id": "61285844",
@@ -742,7 +742,7 @@
       "protein100": 5.7,
       "kcal100": 422.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61285844",
-      "checkedAt": "2026-12-13T20:08:43.824685+00:00"
+      "checkedAt": "2026-12-14T23:00:18.726844+00:00"
     },
     {
       "id": "61271458",
@@ -755,7 +755,7 @@
       "protein100": 6.4,
       "kcal100": 533.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271458",
-      "checkedAt": "2026-12-13T20:08:25.202632+00:00"
+      "checkedAt": "2026-12-14T23:00:06.809049+00:00"
     },
     {
       "id": "21065758",
@@ -768,7 +768,7 @@
       "protein100": 3.4,
       "kcal100": 458.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21065758",
-      "checkedAt": "2026-12-13T20:07:29.579566+00:00"
+      "checkedAt": "2026-12-14T22:59:33.155993+00:00"
     },
     {
       "id": "60588944",
@@ -781,7 +781,7 @@
       "protein100": 10.6,
       "kcal100": 251.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60588944",
-      "checkedAt": "2026-12-13T20:07:35.376535+00:00"
+      "checkedAt": "2026-12-14T22:59:35.778030+00:00"
     },
     {
       "id": "61276501",
@@ -794,7 +794,7 @@
       "protein100": 6.1,
       "kcal100": 450.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61276501",
-      "checkedAt": "2026-12-13T20:08:30.498397+00:00"
+      "checkedAt": "2026-12-14T23:00:10.284549+00:00"
     },
     {
       "id": "61228996",
@@ -807,7 +807,7 @@
       "protein100": 5.8,
       "kcal100": 478.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228996",
-      "checkedAt": "2026-12-13T20:08:08.219058+00:00"
+      "checkedAt": "2026-12-14T22:59:55.672803+00:00"
     },
     {
       "id": "61272730",
@@ -820,7 +820,7 @@
       "protein100": 6.5,
       "kcal100": 460.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272730",
-      "checkedAt": "2026-12-13T20:08:27.034450+00:00"
+      "checkedAt": "2026-12-14T23:00:08.435457+00:00"
     },
     {
       "id": "60291542",
@@ -833,7 +833,7 @@
       "protein100": 7.2,
       "kcal100": 358.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60291542",
-      "checkedAt": "2026-12-13T20:07:33.332826+00:00"
+      "checkedAt": "2026-12-14T22:59:34.667778+00:00"
     },
     {
       "id": "60481383",
@@ -846,7 +846,7 @@
       "protein100": 7.4,
       "kcal100": 364.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60481383",
-      "checkedAt": "2026-12-13T20:07:33.793511+00:00"
+      "checkedAt": "2026-12-14T22:59:35.034417+00:00"
     },
     {
       "id": "61269560",
@@ -859,7 +859,7 @@
       "protein100": 9.1,
       "kcal100": 344.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269560",
-      "checkedAt": "2026-12-13T20:08:21.404793+00:00"
+      "checkedAt": "2026-12-14T23:00:04.122575+00:00"
     },
     {
       "id": "60797336",
@@ -872,7 +872,7 @@
       "protein100": 8.2,
       "kcal100": 497.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60797336",
-      "checkedAt": "2026-12-13T20:07:56.702203+00:00"
+      "checkedAt": "2026-12-14T22:59:49.247102+00:00"
     },
     {
       "id": "61282712",
@@ -885,7 +885,7 @@
       "protein100": 13.8,
       "kcal100": 172.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282712",
-      "checkedAt": "2026-12-13T20:08:41.772936+00:00"
+      "checkedAt": "2026-12-14T23:00:17.888225+00:00"
     },
     {
       "id": "61270716",
@@ -898,7 +898,7 @@
       "protein100": 6.5,
       "kcal100": 234.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270716",
-      "checkedAt": "2026-12-13T20:08:23.111901+00:00"
+      "checkedAt": "2026-12-14T23:00:05.729801+00:00"
     },
     {
       "id": "60088980",
@@ -911,7 +911,7 @@
       "protein100": 3.9,
       "kcal100": 95.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60088980",
-      "checkedAt": "2026-12-13T20:07:32.989652+00:00"
+      "checkedAt": "2026-12-14T22:59:34.389680+00:00"
     },
     {
       "id": "61268352",
@@ -924,7 +924,7 @@
       "protein100": 3.9,
       "kcal100": 95.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268352",
-      "checkedAt": "2026-12-13T20:08:13.876650+00:00"
+      "checkedAt": "2026-12-14T22:59:59.234685+00:00"
     },
     {
       "id": "61270718",
@@ -937,7 +937,7 @@
       "protein100": 4.2,
       "kcal100": 396.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270718",
-      "checkedAt": "2026-12-13T20:08:23.512275+00:00"
+      "checkedAt": "2026-12-14T23:00:05.835300+00:00"
     },
     {
       "id": "61228771",
@@ -950,7 +950,7 @@
       "protein100": 1.9,
       "kcal100": 114.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228771",
-      "checkedAt": "2026-12-13T20:08:06.992904+00:00"
+      "checkedAt": "2026-12-14T22:59:55.108953+00:00"
     },
     {
       "id": "61278483",
@@ -963,7 +963,7 @@
       "protein100": 2.6,
       "kcal100": 150.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278483",
-      "checkedAt": "2026-12-13T20:08:33.611460+00:00"
+      "checkedAt": "2026-12-14T23:00:11.669086+00:00"
     },
     {
       "id": "61228836",
@@ -976,7 +976,7 @@
       "protein100": 6.6,
       "kcal100": 162.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228836",
-      "checkedAt": "2026-12-13T20:08:07.582686+00:00"
+      "checkedAt": "2026-12-14T22:59:55.411867+00:00"
     },
     {
       "id": "61266810",
@@ -989,7 +989,7 @@
       "protein100": 2.8,
       "kcal100": 335.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61266810",
-      "checkedAt": "2026-12-13T20:08:13.152102+00:00"
+      "checkedAt": "2026-12-14T22:59:58.612139+00:00"
     },
     {
       "id": "61270637",
@@ -1002,7 +1002,7 @@
       "protein100": 3.3,
       "kcal100": 414.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270637",
-      "checkedAt": "2026-12-13T20:08:22.834989+00:00"
+      "checkedAt": "2026-12-14T23:00:05.972280+00:00"
     },
     {
       "id": "60631797",
@@ -1015,7 +1015,7 @@
       "protein100": 10.4,
       "kcal100": 272.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60631797",
-      "checkedAt": "2026-12-13T20:07:37.754117+00:00"
+      "checkedAt": "2026-12-14T22:59:37.367805+00:00"
     },
     {
       "id": "21055031",
@@ -1028,7 +1028,7 @@
       "protein100": 5.2,
       "kcal100": 364.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21055031",
-      "checkedAt": "2026-12-13T20:07:27.952830+00:00"
+      "checkedAt": "2026-12-14T22:59:31.916279+00:00"
     },
     {
       "id": "61218297",
@@ -1041,7 +1041,7 @@
       "protein100": 9.7,
       "kcal100": 227.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218297",
-      "checkedAt": "2026-12-13T20:08:03.538313+00:00"
+      "checkedAt": "2026-12-14T22:59:52.429041+00:00"
     },
     {
       "id": "21054898",
@@ -1054,7 +1054,7 @@
       "protein100": 4.0,
       "kcal100": 341.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21054898",
-      "checkedAt": "2026-12-13T20:07:27.199034+00:00"
+      "checkedAt": "2026-12-14T22:59:31.997844+00:00"
     },
     {
       "id": "60763784",
@@ -1067,7 +1067,7 @@
       "protein100": 4.6,
       "kcal100": 419.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60763784",
-      "checkedAt": "2026-12-13T20:06:37.763030+00:00"
+      "checkedAt": "2026-12-14T22:59:45.649865+00:00"
     },
     {
       "id": "60518824",
@@ -1080,7 +1080,7 @@
       "protein100": 3.1,
       "kcal100": 375.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60518824",
-      "checkedAt": "2026-12-13T20:07:34.233033+00:00"
+      "checkedAt": "2026-12-14T22:59:35.382169+00:00"
     },
     {
       "id": "61272609",
@@ -1093,7 +1093,7 @@
       "protein100": 11.8,
       "kcal100": 246.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272609",
-      "checkedAt": "2026-12-13T20:08:26.241315+00:00"
+      "checkedAt": "2026-12-14T23:00:07.952654+00:00"
     },
     {
       "id": "61282713",
@@ -1106,7 +1106,7 @@
       "protein100": 7.8,
       "kcal100": 275.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282713",
-      "checkedAt": "2026-12-13T20:08:41.733515+00:00"
+      "checkedAt": "2026-12-14T23:00:17.628698+00:00"
     },
     {
       "id": "60760399",
@@ -1119,7 +1119,7 @@
       "protein100": 3.3,
       "kcal100": 346.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60760399",
-      "checkedAt": "2026-12-13T20:07:48.850575+00:00"
+      "checkedAt": "2026-12-14T22:59:45.095446+00:00"
     },
     {
       "id": "60475298",
@@ -1132,7 +1132,7 @@
       "protein100": 3.0,
       "kcal100": 364.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60475298",
-      "checkedAt": "2026-12-13T20:07:33.801067+00:00"
+      "checkedAt": "2026-12-14T22:59:34.829959+00:00"
     },
     {
       "id": "21059813",
@@ -1145,7 +1145,7 @@
       "protein100": 3.5,
       "kcal100": 359.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21059813",
-      "checkedAt": "2026-12-13T20:07:27.747709+00:00"
+      "checkedAt": "2026-12-14T22:59:32.530898+00:00"
     },
     {
       "id": "60518825",
@@ -1158,7 +1158,7 @@
       "protein100": 3.8,
       "kcal100": 361.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60518825",
-      "checkedAt": "2026-12-13T20:07:34.177995+00:00"
+      "checkedAt": "2026-12-14T22:59:35.030683+00:00"
     },
     {
       "id": "61268565",
@@ -1171,7 +1171,7 @@
       "protein100": 6.2,
       "kcal100": 379.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268565",
-      "checkedAt": "2026-12-13T20:08:14.456484+00:00"
+      "checkedAt": "2026-12-14T22:59:59.640594+00:00"
     },
     {
       "id": "21065023",
@@ -1184,7 +1184,7 @@
       "protein100": 3.5,
       "kcal100": 356.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21065023",
-      "checkedAt": "2026-12-13T20:07:29.678121+00:00"
+      "checkedAt": "2026-12-14T22:59:33.153511+00:00"
     },
     {
       "id": "61278120",
@@ -1197,7 +1197,7 @@
       "protein100": 4.3,
       "kcal100": 127.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278120",
-      "checkedAt": "2026-12-13T20:08:33.298747+00:00"
+      "checkedAt": "2026-12-14T23:00:11.365333+00:00"
     },
     {
       "id": "61271376",
@@ -1210,7 +1210,7 @@
       "protein100": 6.2,
       "kcal100": 101.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271376",
-      "checkedAt": "2026-12-13T20:08:24.706423+00:00"
+      "checkedAt": "2026-12-14T23:00:06.499471+00:00"
     },
     {
       "id": "61268555",
@@ -1223,7 +1223,7 @@
       "protein100": 7.7,
       "kcal100": 192.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268555",
-      "checkedAt": "2026-12-13T20:08:14.389426+00:00"
+      "checkedAt": "2026-12-14T22:59:59.557204+00:00"
     },
     {
       "id": "21059978",
@@ -1236,7 +1236,7 @@
       "protein100": 4.8,
       "kcal100": 362.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21059978",
-      "checkedAt": "2026-12-13T20:07:28.732806+00:00"
+      "checkedAt": "2026-12-14T22:59:32.466619+00:00"
     },
     {
       "id": "61270846",
@@ -1249,7 +1249,7 @@
       "protein100": 4.5,
       "kcal100": 338.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270846",
-      "checkedAt": "2026-12-13T20:08:23.970930+00:00"
+      "checkedAt": "2026-12-14T23:00:05.920178+00:00"
     },
     {
       "id": "21065740",
@@ -1262,7 +1262,7 @@
       "protein100": 5.1,
       "kcal100": 350.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21065740",
-      "checkedAt": "2026-12-13T20:07:30.276830+00:00"
+      "checkedAt": "2026-12-14T22:59:33.077302+00:00"
     },
     {
       "id": "60753161",
@@ -1275,7 +1275,7 @@
       "protein100": 4.6,
       "kcal100": 59.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753161",
-      "checkedAt": "2026-12-13T20:07:45.731778+00:00"
+      "checkedAt": "2026-12-14T22:59:42.925719+00:00"
     },
     {
       "id": "60788327",
@@ -1288,7 +1288,7 @@
       "protein100": 7.6,
       "kcal100": 269.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60788327",
-      "checkedAt": "2026-12-13T20:07:55.243089+00:00"
+      "checkedAt": "2026-12-14T22:59:48.573969+00:00"
     },
     {
       "id": "61219014",
@@ -1301,7 +1301,7 @@
       "protein100": 4.2,
       "kcal100": 436.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61219014",
-      "checkedAt": "2026-12-13T20:08:04.769186+00:00"
+      "checkedAt": "2026-12-14T22:59:53.795155+00:00"
     },
     {
       "id": "60535969",
@@ -1314,7 +1314,7 @@
       "protein100": 6.1,
       "kcal100": 365.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60535969",
-      "checkedAt": "2026-12-13T20:07:34.856282+00:00"
+      "checkedAt": "2026-12-14T22:59:35.644805+00:00"
     },
     {
       "id": "21053032",
@@ -1327,7 +1327,7 @@
       "protein100": 0.5,
       "kcal100": 136.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21053032",
-      "checkedAt": "2026-12-13T20:07:26.433125+00:00"
+      "checkedAt": "2026-12-14T22:59:31.026279+00:00"
     },
     {
       "id": "61218707",
@@ -1340,7 +1340,7 @@
       "protein100": 8.9,
       "kcal100": 118.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218707",
-      "checkedAt": "2026-12-13T20:08:03.533787+00:00"
+      "checkedAt": "2026-12-14T22:59:52.868039+00:00"
     },
     {
       "id": "61279251",
@@ -1353,7 +1353,7 @@
       "protein100": 5.4,
       "kcal100": 209.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279251",
-      "checkedAt": "2026-12-13T20:08:34.802810+00:00"
+      "checkedAt": "2026-12-14T23:00:13.357868+00:00"
     },
     {
       "id": "61278101",
@@ -1366,7 +1366,7 @@
       "protein100": 2.3,
       "kcal100": 145.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278101",
-      "checkedAt": "2026-12-13T20:08:31.417748+00:00"
+      "checkedAt": "2026-12-14T23:00:10.501197+00:00"
     },
     {
       "id": "60075860",
@@ -1379,7 +1379,7 @@
       "protein100": 1.3,
       "kcal100": 113.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60075860",
-      "checkedAt": "2026-12-13T20:07:32.555253+00:00"
+      "checkedAt": "2026-12-14T22:59:34.193002+00:00"
     },
     {
       "id": "61269360",
@@ -1392,7 +1392,7 @@
       "protein100": 1.7,
       "kcal100": 98.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269360",
-      "checkedAt": "2026-12-13T20:08:18.330626+00:00"
+      "checkedAt": "2026-12-14T23:00:03.382795+00:00"
     },
     {
       "id": "61279267",
@@ -1405,7 +1405,7 @@
       "protein100": 5.3,
       "kcal100": 189.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279267",
-      "checkedAt": "2026-12-13T20:08:36.777976+00:00"
+      "checkedAt": "2026-12-14T23:00:14.230896+00:00"
     },
     {
       "id": "61218837",
@@ -1418,7 +1418,7 @@
       "protein100": 4.7,
       "kcal100": 401.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218837",
-      "checkedAt": "2026-12-13T20:08:04.611115+00:00"
+      "checkedAt": "2026-12-14T22:59:53.179470+00:00"
     },
     {
       "id": "61218982",
@@ -1431,7 +1431,7 @@
       "protein100": 2.9,
       "kcal100": 491.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218982",
-      "checkedAt": "2026-12-13T20:08:04.387292+00:00"
+      "checkedAt": "2026-12-14T22:59:53.305796+00:00"
     },
     {
       "id": "61231125",
@@ -1444,7 +1444,7 @@
       "protein100": 13.0,
       "kcal100": 271.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61231125",
-      "checkedAt": "2026-12-13T20:08:10.337138+00:00"
+      "checkedAt": "2026-12-14T22:59:57.190703+00:00"
     },
     {
       "id": "61272727",
@@ -1457,7 +1457,7 @@
       "protein100": 9.4,
       "kcal100": 262.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272727",
-      "checkedAt": "2026-12-13T20:08:26.622090+00:00"
+      "checkedAt": "2026-12-14T23:00:07.879540+00:00"
     },
     {
       "id": "61230806",
@@ -1470,7 +1470,7 @@
       "protein100": 8.6,
       "kcal100": 415.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61230806",
-      "checkedAt": "2026-12-13T20:08:09.634770+00:00"
+      "checkedAt": "2026-12-14T22:59:56.547225+00:00"
     },
     {
       "id": "61227107",
@@ -1483,7 +1483,7 @@
       "protein100": 7.5,
       "kcal100": 424.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61227107",
-      "checkedAt": "2026-12-13T20:08:06.288014+00:00"
+      "checkedAt": "2026-12-14T22:59:54.629356+00:00"
     },
     {
       "id": "61227219",
@@ -1496,7 +1496,7 @@
       "protein100": 7.4,
       "kcal100": 428.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61227219",
-      "checkedAt": "2026-12-13T20:08:06.772177+00:00"
+      "checkedAt": "2026-12-14T22:59:55.221323+00:00"
     },
     {
       "id": "61227155",
@@ -1509,7 +1509,7 @@
       "protein100": 6.6,
       "kcal100": 410.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61227155",
-      "checkedAt": "2026-12-13T20:08:06.484612+00:00"
+      "checkedAt": "2026-12-14T22:59:55.136321+00:00"
     },
     {
       "id": "61226488",
@@ -1522,7 +1522,7 @@
       "protein100": 9.3,
       "kcal100": 481.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61226488",
-      "checkedAt": "2026-12-13T20:08:06.070516+00:00"
+      "checkedAt": "2026-12-14T22:59:54.834447+00:00"
     },
     {
       "id": "61285747",
@@ -1535,7 +1535,7 @@
       "protein100": 7.2,
       "kcal100": 385.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61285747",
-      "checkedAt": "2026-12-13T20:08:43.187878+00:00"
+      "checkedAt": "2026-12-14T23:00:18.079880+00:00"
     },
     {
       "id": "61280845",
@@ -1548,7 +1548,7 @@
       "protein100": 12.0,
       "kcal100": 273.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61280845",
-      "checkedAt": "2026-12-13T20:08:38.519080+00:00"
+      "checkedAt": "2026-12-14T23:00:15.127651+00:00"
     },
     {
       "id": "20083633",
@@ -1561,7 +1561,7 @@
       "protein100": 5.4,
       "kcal100": 474.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp20083633",
-      "checkedAt": "2026-12-13T20:07:24.813715+00:00"
+      "checkedAt": "2026-12-14T22:59:30.126212+00:00"
     },
     {
       "id": "61239315",
@@ -1574,7 +1574,7 @@
       "protein100": 1.1,
       "kcal100": 62.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61239315",
-      "checkedAt": "2026-12-13T20:08:11.673515+00:00"
+      "checkedAt": "2026-12-14T22:59:57.938743+00:00"
     },
     {
       "id": "60712017",
@@ -1587,7 +1587,7 @@
       "protein100": 9.1,
       "kcal100": 153.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60712017",
-      "checkedAt": "2026-12-13T20:07:38.914726+00:00"
+      "checkedAt": "2026-12-14T22:59:39.005264+00:00"
     },
     {
       "id": "61271460",
@@ -1600,7 +1600,7 @@
       "protein100": 10.3,
       "kcal100": 233.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271460",
-      "checkedAt": "2026-12-13T20:08:25.974624+00:00"
+      "checkedAt": "2026-12-14T23:00:07.691577+00:00"
     },
     {
       "id": "60640840",
@@ -1613,7 +1613,7 @@
       "protein100": 12.0,
       "kcal100": 139.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60640840",
-      "checkedAt": "2026-12-13T20:07:37.918643+00:00"
+      "checkedAt": "2026-12-14T22:59:37.961224+00:00"
     },
     {
       "id": "61229732",
@@ -1626,7 +1626,7 @@
       "protein100": 8.5,
       "kcal100": 126.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61229732",
-      "checkedAt": "2026-12-13T20:08:08.854363+00:00"
+      "checkedAt": "2026-12-14T22:59:56.443454+00:00"
     },
     {
       "id": "61235024",
@@ -1639,7 +1639,7 @@
       "protein100": 10.6,
       "kcal100": 273.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61235024",
-      "checkedAt": "2026-12-13T20:08:12.570040+00:00"
+      "checkedAt": "2026-12-14T22:59:57.555779+00:00"
     },
     {
       "id": "61268590",
@@ -1652,7 +1652,7 @@
       "protein100": 6.1,
       "kcal100": 140.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268590",
-      "checkedAt": "2026-12-13T20:08:14.883502+00:00"
+      "checkedAt": "2026-12-14T23:00:00.174490+00:00"
     },
     {
       "id": "61278260",
@@ -1665,7 +1665,7 @@
       "protein100": 3.2,
       "kcal100": 173.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278260",
-      "checkedAt": "2026-12-13T20:08:32.883800+00:00"
+      "checkedAt": "2026-12-14T23:00:12.156641+00:00"
     },
     {
       "id": "61278484",
@@ -1678,7 +1678,7 @@
       "protein100": 3.2,
       "kcal100": 173.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278484",
-      "checkedAt": "2026-12-13T20:08:33.967502+00:00"
+      "checkedAt": "2026-12-14T23:00:11.879765+00:00"
     },
     {
       "id": "61268236",
@@ -1691,7 +1691,7 @@
       "protein100": 5.5,
       "kcal100": 473.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268236",
-      "checkedAt": "2026-12-13T20:08:13.798142+00:00"
+      "checkedAt": "2026-12-14T22:59:58.538744+00:00"
     },
     {
       "id": "60499837",
@@ -1704,7 +1704,7 @@
       "protein100": 4.6,
       "kcal100": 259.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60499837",
-      "checkedAt": "2026-12-13T20:07:33.541759+00:00"
+      "checkedAt": "2026-12-14T22:59:34.780694+00:00"
     },
     {
       "id": "61281797",
@@ -1717,7 +1717,7 @@
       "protein100": 1.0,
       "kcal100": 17.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61281797",
-      "checkedAt": "2026-12-13T20:08:39.191196+00:00"
+      "checkedAt": "2026-12-14T23:00:15.905347+00:00"
     },
     {
       "id": "61281800",
@@ -1730,7 +1730,7 @@
       "protein100": 0.1,
       "kcal100": 13.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61281800",
-      "checkedAt": "2026-12-13T20:08:39.709336+00:00"
+      "checkedAt": "2026-12-14T23:00:16.688371+00:00"
     },
     {
       "id": "61281799",
@@ -1743,7 +1743,7 @@
       "protein100": 0.0,
       "kcal100": 10.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61281799",
-      "checkedAt": "2026-12-13T20:08:39.594273+00:00"
+      "checkedAt": "2026-12-14T23:00:16.507427+00:00"
     },
     {
       "id": "61281798",
@@ -1756,7 +1756,7 @@
       "protein100": 0.0,
       "kcal100": 13.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61281798",
-      "checkedAt": "2026-12-13T20:08:39.014925+00:00"
+      "checkedAt": "2026-12-14T23:00:16.243789+00:00"
     },
     {
       "id": "61268681",
@@ -1769,7 +1769,7 @@
       "protein100": 1.7,
       "kcal100": 105.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268681",
-      "checkedAt": "2026-12-13T20:08:16.378872+00:00"
+      "checkedAt": "2026-12-14T23:00:00.612496+00:00"
     },
     {
       "id": "61269524",
@@ -1795,7 +1795,7 @@
       "protein100": 11.5,
       "kcal100": 241.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269532",
-      "checkedAt": "2026-12-13T20:08:20.445254+00:00"
+      "checkedAt": "2026-12-14T23:00:03.788841+00:00"
     },
     {
       "id": "61273030",
@@ -1808,7 +1808,7 @@
       "protein100": 3.6,
       "kcal100": 293.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273030",
-      "checkedAt": "2026-12-13T20:08:28.002257+00:00"
+      "checkedAt": "2026-12-14T23:00:09.250019+00:00"
     },
     {
       "id": "61218264",
@@ -1821,7 +1821,7 @@
       "protein100": 4.1,
       "kcal100": 132.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218264",
-      "checkedAt": "2026-12-13T20:08:01.612160+00:00"
+      "checkedAt": "2026-12-14T22:59:51.977447+00:00"
     },
     {
       "id": "61269522",
@@ -1834,7 +1834,7 @@
       "protein100": 2.0,
       "kcal100": 136.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269522",
-      "checkedAt": "2026-12-13T20:08:19.871123+00:00"
+      "checkedAt": "2026-12-14T23:00:02.999072+00:00"
     },
     {
       "id": "61218269",
@@ -1847,7 +1847,7 @@
       "protein100": 4.4,
       "kcal100": 141.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218269",
-      "checkedAt": "2026-12-13T20:08:01.727293+00:00"
+      "checkedAt": "2026-12-14T22:59:52.272828+00:00"
     },
     {
       "id": "61218272",
@@ -1860,7 +1860,7 @@
       "protein100": 4.4,
       "kcal100": 141.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218272",
-      "checkedAt": "2026-12-13T20:08:02.273196+00:00"
+      "checkedAt": "2026-12-14T22:59:52.541019+00:00"
     },
     {
       "id": "61269525",
@@ -1873,7 +1873,7 @@
       "protein100": 9.8,
       "kcal100": 123.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269525",
-      "checkedAt": "2026-12-13T20:08:20.337264+00:00"
+      "checkedAt": "2026-12-14T23:00:03.581753+00:00"
     },
     {
       "id": "61269491",
@@ -1886,7 +1886,7 @@
       "protein100": 16.7,
       "kcal100": 134.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269491",
-      "checkedAt": "2026-12-13T20:08:19.687550+00:00"
+      "checkedAt": "2026-12-14T23:00:02.947276+00:00"
     },
     {
       "id": "61273031",
@@ -1899,7 +1899,7 @@
       "protein100": 6.3,
       "kcal100": 415.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273031",
-      "checkedAt": "2026-12-13T20:08:28.488947+00:00"
+      "checkedAt": "2026-12-14T23:00:08.736841+00:00"
     },
     {
       "id": "61269490",
@@ -1912,7 +1912,7 @@
       "protein100": 5.3,
       "kcal100": 129.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269490",
-      "checkedAt": "2026-12-13T20:08:19.538142+00:00"
+      "checkedAt": "2026-12-14T23:00:02.749443+00:00"
     },
     {
       "id": "61269489",
@@ -1925,7 +1925,7 @@
       "protein100": 1.6,
       "kcal100": 148.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269489",
-      "checkedAt": "2026-12-13T20:08:19.227639+00:00"
+      "checkedAt": "2026-12-14T23:00:02.483169+00:00"
     },
     {
       "id": "61269488",
@@ -1938,7 +1938,7 @@
       "protein100": 11.8,
       "kcal100": 275.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269488",
-      "checkedAt": "2026-12-13T20:08:18.896011+00:00"
+      "checkedAt": "2026-12-14T23:00:02.649005+00:00"
     },
     {
       "id": "61271459",
@@ -1951,7 +1951,7 @@
       "protein100": 6.1,
       "kcal100": 458.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271459",
-      "checkedAt": "2026-12-13T20:08:25.319812+00:00"
+      "checkedAt": "2026-12-14T23:00:07.182065+00:00"
     },
     {
       "id": "61270847",
@@ -1964,7 +1964,7 @@
       "protein100": 5.7,
       "kcal100": 475.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61270847",
-      "checkedAt": "2026-12-13T20:06:53.177751+00:00"
+      "checkedAt": "2026-12-14T23:00:06.259562+00:00"
     },
     {
       "id": "61268248",
@@ -1977,7 +1977,7 @@
       "protein100": 3.4,
       "kcal100": 395.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268248",
-      "checkedAt": "2026-12-13T20:08:14.003143+00:00"
+      "checkedAt": "2026-12-14T22:59:59.028890+00:00"
     },
     {
       "id": "60733081",
@@ -1990,7 +1990,7 @@
       "protein100": 5.3,
       "kcal100": 476.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60733081",
-      "checkedAt": "2026-12-13T20:07:40.021371+00:00"
+      "checkedAt": "2026-12-14T22:59:39.152444+00:00"
     },
     {
       "id": "60588935",
@@ -2003,7 +2003,7 @@
       "protein100": 3.4,
       "kcal100": 76.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60588935",
-      "checkedAt": "2026-12-13T20:07:34.941750+00:00"
+      "checkedAt": "2026-12-14T22:59:35.818863+00:00"
     },
     {
       "id": "60764542",
@@ -2016,7 +2016,7 @@
       "protein100": 10.7,
       "kcal100": 187.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60764542",
-      "checkedAt": "2026-12-13T20:07:49.401514+00:00"
+      "checkedAt": "2026-12-14T22:59:46.030534+00:00"
     },
     {
       "id": "60631045",
@@ -2029,7 +2029,7 @@
       "protein100": 6.1,
       "kcal100": 448.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60631045",
-      "checkedAt": "2026-12-13T20:07:37.002859+00:00"
+      "checkedAt": "2026-12-14T22:59:36.871723+00:00"
     },
     {
       "id": "60788188",
@@ -2042,7 +2042,7 @@
       "protein100": 2.6,
       "kcal100": 70.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60788188",
-      "checkedAt": "2026-12-13T20:07:55.016563+00:00"
+      "checkedAt": "2026-12-14T22:59:48.627551+00:00"
     },
     {
       "id": "60787750",
@@ -2055,7 +2055,7 @@
       "protein100": 2.4,
       "kcal100": 53.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60787750",
-      "checkedAt": "2026-12-13T20:07:54.308694+00:00"
+      "checkedAt": "2026-12-14T22:59:48.065093+00:00"
     },
     {
       "id": "60788186",
@@ -2068,7 +2068,7 @@
       "protein100": 2.7,
       "kcal100": 70.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60788186",
-      "checkedAt": "2026-12-13T20:07:54.883718+00:00"
+      "checkedAt": "2026-12-14T22:59:48.276095+00:00"
     },
     {
       "id": "60788187",
@@ -2081,7 +2081,7 @@
       "protein100": 3.7,
       "kcal100": 61.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60788187",
-      "checkedAt": "2026-12-13T20:07:54.693834+00:00"
+      "checkedAt": "2026-12-14T22:59:48.360835+00:00"
     },
     {
       "id": "61279266",
@@ -2094,7 +2094,7 @@
       "protein100": 6.4,
       "kcal100": 152.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279266",
-      "checkedAt": "2026-12-13T20:08:36.708642+00:00"
+      "checkedAt": "2026-12-14T23:00:14.264861+00:00"
     },
     {
       "id": "61216308",
@@ -2120,7 +2120,7 @@
       "protein100": 0.9,
       "kcal100": 65.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268683",
-      "checkedAt": "2026-12-13T20:08:17.078189+00:00"
+      "checkedAt": "2026-12-14T23:00:01.340871+00:00"
     },
     {
       "id": "61280844",
@@ -2133,7 +2133,7 @@
       "protein100": 12.0,
       "kcal100": 284.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61280844",
-      "checkedAt": "2026-12-13T20:08:37.961984+00:00"
+      "checkedAt": "2026-12-14T23:00:15.242605+00:00"
     },
     {
       "id": "60753634",
@@ -2146,7 +2146,7 @@
       "protein100": 7.9,
       "kcal100": 108.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753634",
-      "checkedAt": "2026-12-13T20:07:47.314053+00:00"
+      "checkedAt": "2026-12-14T22:59:43.944647+00:00"
     },
     {
       "id": "61113763",
@@ -2159,7 +2159,7 @@
       "protein100": 14.6,
       "kcal100": 153.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61113763",
-      "checkedAt": "2026-12-13T20:07:57.985526+00:00"
+      "checkedAt": "2026-12-14T22:59:50.189071+00:00"
     },
     {
       "id": "61268954",
@@ -2172,7 +2172,7 @@
       "protein100": 11.9,
       "kcal100": 214.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268954",
-      "checkedAt": "2026-12-13T20:08:18.446929+00:00"
+      "checkedAt": "2026-12-14T23:00:02.167449+00:00"
     },
     {
       "id": "60073673",
@@ -2185,7 +2185,7 @@
       "protein100": 1.3,
       "kcal100": 95.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60073673",
-      "checkedAt": "2026-12-13T20:07:31.220541+00:00"
+      "checkedAt": "2026-12-14T22:59:33.935515+00:00"
     },
     {
       "id": "60764649",
@@ -2198,7 +2198,7 @@
       "protein100": 0.6,
       "kcal100": 49.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60764649",
-      "checkedAt": "2026-12-13T20:07:49.484194+00:00"
+      "checkedAt": "2026-12-14T22:59:45.820008+00:00"
     },
     {
       "id": "60737001",
@@ -2224,7 +2224,7 @@
       "protein100": 7.4,
       "kcal100": 213.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268597",
-      "checkedAt": "2026-12-13T20:08:15.605583+00:00"
+      "checkedAt": "2026-12-14T23:00:00.756997+00:00"
     },
     {
       "id": "61230690",
@@ -2237,7 +2237,7 @@
       "protein100": 3.0,
       "kcal100": 428.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61230690",
-      "checkedAt": "2026-12-13T20:08:09.031477+00:00"
+      "checkedAt": "2026-12-14T22:59:56.338394+00:00"
     },
     {
       "id": "21054015",
@@ -2250,7 +2250,7 @@
       "protein100": 3.5,
       "kcal100": 358.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21054015",
-      "checkedAt": "2026-12-13T20:07:26.975844+00:00"
+      "checkedAt": "2026-12-14T22:59:31.501558+00:00"
     },
     {
       "id": "21058526",
@@ -2263,7 +2263,7 @@
       "protein100": 3.0,
       "kcal100": 375.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21058526",
-      "checkedAt": "2026-12-13T20:07:28.039889+00:00"
+      "checkedAt": "2026-12-14T22:59:32.261810+00:00"
     },
     {
       "id": "21059974",
@@ -2276,7 +2276,7 @@
       "protein100": 2.4,
       "kcal100": 405.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21059974",
-      "checkedAt": "2026-12-13T20:07:28.864791+00:00"
+      "checkedAt": "2026-12-14T22:59:32.859887+00:00"
     },
     {
       "id": "60710648",
@@ -2289,7 +2289,7 @@
       "protein100": 11.0,
       "kcal100": 240.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60710648",
-      "checkedAt": "2026-12-13T20:07:39.400941+00:00"
+      "checkedAt": "2026-12-14T22:59:38.971857+00:00"
     },
     {
       "id": "60599354",
@@ -2302,7 +2302,7 @@
       "protein100": 12.5,
       "kcal100": 242.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60599354",
-      "checkedAt": "2026-12-13T20:07:35.960017+00:00"
+      "checkedAt": "2026-12-14T22:59:36.359572+00:00"
     },
     {
       "id": "21053793",
@@ -2315,7 +2315,7 @@
       "protein100": 6.4,
       "kcal100": 369.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21053793",
-      "checkedAt": "2026-12-13T20:07:27.178462+00:00"
+      "checkedAt": "2026-12-14T22:59:31.429066+00:00"
     },
     {
       "id": "61217984",
@@ -2328,7 +2328,7 @@
       "protein100": 8.3,
       "kcal100": 263.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61217984",
-      "checkedAt": "2026-12-13T20:07:59.529965+00:00"
+      "checkedAt": "2026-12-14T22:59:50.876180+00:00"
     },
     {
       "id": "61282708",
@@ -2341,7 +2341,7 @@
       "protein100": 11.4,
       "kcal100": 126.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282708",
-      "checkedAt": "2026-12-13T20:08:40.569796+00:00"
+      "checkedAt": "2026-12-14T23:00:16.832378+00:00"
     },
     {
       "id": "61279140",
@@ -2354,7 +2354,7 @@
       "protein100": 5.3,
       "kcal100": 113.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279140",
-      "checkedAt": "2026-12-13T20:08:34.254910+00:00"
+      "checkedAt": "2026-12-14T23:00:12.582639+00:00"
     },
     {
       "id": "60606352",
@@ -2367,7 +2367,7 @@
       "protein100": 8.8,
       "kcal100": 194.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60606352",
-      "checkedAt": "2026-12-13T20:07:36.037359+00:00"
+      "checkedAt": "2026-12-14T22:59:36.394307+00:00"
     },
     {
       "id": "61282709",
@@ -2380,7 +2380,7 @@
       "protein100": 8.9,
       "kcal100": 142.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61282709",
-      "checkedAt": "2026-12-13T20:08:40.427923+00:00"
+      "checkedAt": "2026-12-14T23:00:17.190769+00:00"
     },
     {
       "id": "60787676",
@@ -2393,7 +2393,7 @@
       "protein100": 4.8,
       "kcal100": 389.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60787676",
-      "checkedAt": "2026-12-13T20:07:53.843868+00:00"
+      "checkedAt": "2026-12-14T22:59:48.148863+00:00"
     },
     {
       "id": "60753623",
@@ -2406,7 +2406,7 @@
       "protein100": 9.1,
       "kcal100": 371.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753623",
-      "checkedAt": "2026-12-13T20:07:45.909676+00:00"
+      "checkedAt": "2026-12-14T22:59:43.472756+00:00"
     },
     {
       "id": "60753626",
@@ -2419,7 +2419,7 @@
       "protein100": 3.8,
       "kcal100": 207.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753626",
-      "checkedAt": "2026-12-13T20:07:46.879172+00:00"
+      "checkedAt": "2026-12-14T22:59:43.653399+00:00"
     },
     {
       "id": "60753624",
@@ -2432,7 +2432,7 @@
       "protein100": 8.1,
       "kcal100": 350.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753624",
-      "checkedAt": "2026-12-13T20:07:46.392445+00:00"
+      "checkedAt": "2026-12-14T22:59:43.913956+00:00"
     },
     {
       "id": "61279264",
@@ -2445,7 +2445,7 @@
       "protein100": 7.2,
       "kcal100": 164.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279264",
-      "checkedAt": "2026-12-13T20:08:36.016852+00:00"
+      "checkedAt": "2026-12-14T23:00:13.840335+00:00"
     },
     {
       "id": "61271377",
@@ -2458,7 +2458,7 @@
       "protein100": 7.0,
       "kcal100": 169.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271377",
-      "checkedAt": "2026-12-13T20:08:24.751361+00:00"
+      "checkedAt": "2026-12-14T23:00:06.983950+00:00"
     },
     {
       "id": "61218051",
@@ -2471,7 +2471,7 @@
       "protein100": 8.4,
       "kcal100": 238.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218051",
-      "checkedAt": "2026-12-13T20:08:00.680096+00:00"
+      "checkedAt": "2026-12-14T22:59:51.539746+00:00"
     },
     {
       "id": "61271456",
@@ -2484,7 +2484,7 @@
       "protein100": 8.9,
       "kcal100": 272.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271456",
-      "checkedAt": "2026-12-13T20:08:25.420909+00:00"
+      "checkedAt": "2026-12-14T23:00:06.996911+00:00"
     },
     {
       "id": "60761680",
@@ -2497,7 +2497,7 @@
       "protein100": 6.1,
       "kcal100": 449.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60761680",
-      "checkedAt": "2026-12-13T20:07:49.180500+00:00"
+      "checkedAt": "2026-12-14T22:59:45.572863+00:00"
     },
     {
       "id": "60758222",
@@ -2510,7 +2510,7 @@
       "protein100": 1.6,
       "kcal100": 394.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60758222",
-      "checkedAt": "2026-12-13T20:07:47.715114+00:00"
+      "checkedAt": "2026-12-14T22:59:44.487989+00:00"
     },
     {
       "id": "61217989",
@@ -2523,7 +2523,7 @@
       "protein100": 6.0,
       "kcal100": 256.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61217989",
-      "checkedAt": "2026-12-13T20:08:00.608431+00:00"
+      "checkedAt": "2026-12-14T22:59:51.635737+00:00"
     },
     {
       "id": "60074071",
@@ -2536,7 +2536,7 @@
       "protein100": 12.5,
       "kcal100": 212.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60074071",
-      "checkedAt": "2026-12-13T20:07:31.494687+00:00"
+      "checkedAt": "2026-12-14T22:59:33.890773+00:00"
     },
     {
       "id": "60746282",
@@ -2549,7 +2549,7 @@
       "protein100": 8.2,
       "kcal100": 189.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60746282",
-      "checkedAt": "2026-12-13T20:07:45.162521+00:00"
+      "checkedAt": "2026-12-14T22:59:43.418655+00:00"
     },
     {
       "id": "61218081",
@@ -2562,7 +2562,7 @@
       "protein100": 7.7,
       "kcal100": 236.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218081",
-      "checkedAt": "2026-12-13T20:08:01.089207+00:00"
+      "checkedAt": "2026-12-14T22:59:51.723252+00:00"
     },
     {
       "id": "60782593",
@@ -2575,7 +2575,7 @@
       "protein100": 13.9,
       "kcal100": 371.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60782593",
-      "checkedAt": "2026-12-13T20:07:52.885263+00:00"
+      "checkedAt": "2026-12-14T22:59:47.346314+00:00"
     },
     {
       "id": "61218352",
@@ -2588,7 +2588,7 @@
       "protein100": 11.6,
       "kcal100": 242.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218352",
-      "checkedAt": "2026-12-13T20:08:02.918895+00:00"
+      "checkedAt": "2026-12-14T22:59:52.634285+00:00"
     },
     {
       "id": "61271375",
@@ -2601,7 +2601,7 @@
       "protein100": 10.5,
       "kcal100": 178.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271375",
-      "checkedAt": "2026-12-13T20:08:23.861642+00:00"
+      "checkedAt": "2026-12-14T23:00:06.170559+00:00"
     },
     {
       "id": "61278119",
@@ -2614,7 +2614,7 @@
       "protein100": 1.2,
       "kcal100": 68.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278119",
-      "checkedAt": "2026-12-13T20:08:32.255207+00:00"
+      "checkedAt": "2026-12-14T23:00:11.403294+00:00"
     },
     {
       "id": "61273870",
@@ -2627,7 +2627,7 @@
       "protein100": 11.0,
       "kcal100": 291.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273870",
-      "checkedAt": "2026-12-13T20:08:30.215602+00:00"
+      "checkedAt": "2026-12-14T23:00:10.279590+00:00"
     },
     {
       "id": "21000161",
@@ -2640,7 +2640,7 @@
       "protein100": 10.6,
       "kcal100": 120.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21000161",
-      "checkedAt": "2026-12-13T20:07:25.026265+00:00"
+      "checkedAt": "2026-12-14T22:59:30.362983+00:00"
     },
     {
       "id": "60708950",
@@ -2653,7 +2653,7 @@
       "protein100": 5.3,
       "kcal100": 477.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60708950",
-      "checkedAt": "2026-12-13T20:07:03.116493+00:00"
+      "checkedAt": "2026-12-14T22:59:38.627871+00:00"
     },
     {
       "id": "61268214",
@@ -2666,7 +2666,7 @@
       "protein100": 5.8,
       "kcal100": 458.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268214",
-      "checkedAt": "2026-12-13T20:08:13.237263+00:00"
+      "checkedAt": "2026-12-14T22:59:58.815654+00:00"
     },
     {
       "id": "61248815",
@@ -2679,7 +2679,7 @@
       "protein100": 7.5,
       "kcal100": 367.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61248815",
-      "checkedAt": "2026-12-13T20:08:12.121128+00:00"
+      "checkedAt": "2026-12-14T22:59:58.122655+00:00"
     },
     {
       "id": "61217985",
@@ -2692,7 +2692,7 @@
       "protein100": 8.0,
       "kcal100": 290.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61217985",
-      "checkedAt": "2026-12-13T20:08:00.337254+00:00"
+      "checkedAt": "2026-12-14T22:59:50.982736+00:00"
     },
     {
       "id": "60708146",
@@ -2705,7 +2705,7 @@
       "protein100": 5.6,
       "kcal100": 497.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60708146",
-      "checkedAt": "2026-12-13T20:07:38.573394+00:00"
+      "checkedAt": "2026-12-14T22:59:38.181142+00:00"
     },
     {
       "id": "60941720",
@@ -2731,7 +2731,7 @@
       "protein100": 11.1,
       "kcal100": 119.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60741464",
-      "checkedAt": "2026-12-13T20:07:44.622903+00:00"
+      "checkedAt": "2026-12-14T22:59:42.285793+00:00"
     },
     {
       "id": "60646892",
@@ -2744,7 +2744,7 @@
       "protein100": 9.0,
       "kcal100": 111.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60646892",
-      "checkedAt": "2026-12-13T20:07:38.085468+00:00"
+      "checkedAt": "2026-12-14T22:59:37.636101+00:00"
     },
     {
       "id": "61273868",
@@ -2757,7 +2757,7 @@
       "protein100": 9.2,
       "kcal100": 275.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273868",
-      "checkedAt": "2026-12-13T20:08:30.114743+00:00"
+      "checkedAt": "2026-12-14T23:00:10.312082+00:00"
     },
     {
       "id": "60787721",
@@ -2770,7 +2770,7 @@
       "protein100": 4.7,
       "kcal100": 112.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60787721",
-      "checkedAt": "2026-12-13T20:07:54.548445+00:00"
+      "checkedAt": "2026-12-14T22:59:48.333421+00:00"
     },
     {
       "id": "60796508",
@@ -2783,7 +2783,7 @@
       "protein100": 5.8,
       "kcal100": 143.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60796508",
-      "checkedAt": "2026-12-13T20:07:55.570435+00:00"
+      "checkedAt": "2026-12-14T22:59:48.660155+00:00"
     },
     {
       "id": "61273001",
@@ -2796,7 +2796,7 @@
       "protein100": 3.6,
       "kcal100": 109.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273001",
-      "checkedAt": "2026-12-13T20:08:27.734651+00:00"
+      "checkedAt": "2026-12-14T23:00:09.050769+00:00"
     },
     {
       "id": "60796511",
@@ -2809,7 +2809,7 @@
       "protein100": 7.6,
       "kcal100": 122.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60796511",
-      "checkedAt": "2026-12-13T20:07:55.998385+00:00"
+      "checkedAt": "2026-12-14T22:59:49.153669+00:00"
     },
     {
       "id": "60796510",
@@ -2822,7 +2822,7 @@
       "protein100": 7.7,
       "kcal100": 117.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60796510",
-      "checkedAt": "2026-12-13T20:07:55.676750+00:00"
+      "checkedAt": "2026-12-14T22:59:49.017727+00:00"
     },
     {
       "id": "60784900",
@@ -2835,7 +2835,7 @@
       "protein100": 11.2,
       "kcal100": 277.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60784900",
-      "checkedAt": "2026-12-13T20:07:53.640641+00:00"
+      "checkedAt": "2026-12-14T22:59:47.789521+00:00"
     },
     {
       "id": "60620620",
@@ -2848,7 +2848,7 @@
       "protein100": 0.4,
       "kcal100": 35.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60620620",
-      "checkedAt": "2026-12-13T20:07:36.571977+00:00"
+      "checkedAt": "2026-12-14T22:59:36.753050+00:00"
     },
     {
       "id": "60784931",
@@ -2861,7 +2861,7 @@
       "protein100": 5.0,
       "kcal100": 190.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60784931",
-      "checkedAt": "2026-12-13T20:07:53.633733+00:00"
+      "checkedAt": "2026-12-14T22:59:47.664114+00:00"
     },
     {
       "id": "61218083",
@@ -2874,7 +2874,7 @@
       "protein100": 10.4,
       "kcal100": 222.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218083",
-      "checkedAt": "2026-12-13T20:08:00.912760+00:00"
+      "checkedAt": "2026-12-14T22:59:51.772236+00:00"
     },
     {
       "id": "61217951",
@@ -2887,7 +2887,7 @@
       "protein100": 9.9,
       "kcal100": 251.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61217951",
-      "checkedAt": "2026-12-13T20:07:59.053527+00:00"
+      "checkedAt": "2026-12-14T22:59:50.707183+00:00"
     },
     {
       "id": "61266547",
@@ -2900,7 +2900,7 @@
       "protein100": 8.6,
       "kcal100": 235.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61266547",
-      "checkedAt": "2026-12-13T20:08:12.544939+00:00"
+      "checkedAt": "2026-12-14T22:59:58.258057+00:00"
     },
     {
       "id": "61266419",
@@ -2913,7 +2913,7 @@
       "protein100": 8.5,
       "kcal100": 231.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61266419",
-      "checkedAt": "2026-12-13T20:08:13.077682+00:00"
+      "checkedAt": "2026-12-14T22:59:58.186867+00:00"
     },
     {
       "id": "61280818",
@@ -2926,7 +2926,7 @@
       "protein100": 11.7,
       "kcal100": 266.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61280818",
-      "checkedAt": "2026-12-13T20:08:37.808764+00:00"
+      "checkedAt": "2026-12-14T23:00:14.657409+00:00"
     },
     {
       "id": "61271374",
@@ -2939,7 +2939,7 @@
       "protein100": 12.0,
       "kcal100": 179.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271374",
-      "checkedAt": "2026-12-13T20:08:23.889690+00:00"
+      "checkedAt": "2026-12-14T23:00:06.415175+00:00"
     },
     {
       "id": "60753452",
@@ -2952,7 +2952,7 @@
       "protein100": 5.2,
       "kcal100": 181.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753452",
-      "checkedAt": "2026-12-13T20:07:45.610454+00:00"
+      "checkedAt": "2026-12-14T22:59:43.390339+00:00"
     },
     {
       "id": "60776016",
@@ -2965,7 +2965,7 @@
       "protein100": 9.8,
       "kcal100": 178.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60776016",
-      "checkedAt": "2026-12-13T20:07:52.277624+00:00"
+      "checkedAt": "2026-12-14T22:59:47.321186+00:00"
     },
     {
       "id": "61273042",
@@ -2978,7 +2978,7 @@
       "protein100": 7.4,
       "kcal100": 193.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273042",
-      "checkedAt": "2026-12-13T20:08:29.080979+00:00"
+      "checkedAt": "2026-12-14T23:00:09.658040+00:00"
     },
     {
       "id": "61218299",
@@ -2991,7 +2991,7 @@
       "protein100": 12.5,
       "kcal100": 249.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218299",
-      "checkedAt": "2026-12-13T20:08:03.011869+00:00"
+      "checkedAt": "2026-12-14T22:59:52.711480+00:00"
     },
     {
       "id": "61268588",
@@ -3004,7 +3004,7 @@
       "protein100": 7.0,
       "kcal100": 238.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268588",
-      "checkedAt": "2026-12-13T20:08:15.107507+00:00"
+      "checkedAt": "2026-12-14T22:59:59.901623+00:00"
     },
     {
       "id": "61231123",
@@ -3017,7 +3017,7 @@
       "protein100": 10.2,
       "kcal100": 220.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61231123",
-      "checkedAt": "2026-12-13T20:08:10.087337+00:00"
+      "checkedAt": "2026-12-14T22:59:57.032163+00:00"
     },
     {
       "id": "61228985",
@@ -3030,7 +3030,7 @@
       "protein100": 9.7,
       "kcal100": 350.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61228985",
-      "checkedAt": "2026-12-13T20:08:08.196290+00:00"
+      "checkedAt": "2026-12-14T22:59:55.919683+00:00"
     },
     {
       "id": "60527222",
@@ -3043,7 +3043,7 @@
       "protein100": 10.8,
       "kcal100": 305.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60527222",
-      "checkedAt": "2026-12-13T20:07:34.611122+00:00"
+      "checkedAt": "2026-12-14T22:59:35.501760+00:00"
     },
     {
       "id": "60710627",
@@ -3056,7 +3056,7 @@
       "protein100": 10.4,
       "kcal100": 187.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60710627",
-      "checkedAt": "2026-12-13T20:07:38.973524+00:00"
+      "checkedAt": "2026-12-14T22:59:38.660167+00:00"
     },
     {
       "id": "61269775",
@@ -3069,7 +3069,7 @@
       "protein100": 12.2,
       "kcal100": 289.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269775",
-      "checkedAt": "2026-12-13T20:08:21.716204+00:00"
+      "checkedAt": "2026-12-14T23:00:04.743971+00:00"
     },
     {
       "id": "60770294",
@@ -3082,7 +3082,7 @@
       "protein100": 7.1,
       "kcal100": 536.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60770294",
-      "checkedAt": "2026-12-13T20:07:51.096484+00:00"
+      "checkedAt": "2026-12-14T22:59:46.739515+00:00"
     },
     {
       "id": "61277069",
@@ -3095,7 +3095,7 @@
       "protein100": 6.1,
       "kcal100": 164.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61277069",
-      "checkedAt": "2026-12-13T20:08:30.696724+00:00"
+      "checkedAt": "2026-12-14T23:00:10.874995+00:00"
     },
     {
       "id": "61271512",
@@ -3108,7 +3108,7 @@
       "protein100": 5.2,
       "kcal100": 209.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61271512",
-      "checkedAt": "2026-12-13T20:08:25.635880+00:00"
+      "checkedAt": "2026-12-14T23:00:07.966488+00:00"
     },
     {
       "id": "60598542",
@@ -3121,7 +3121,7 @@
       "protein100": 10.6,
       "kcal100": 222.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60598542",
-      "checkedAt": "2026-12-13T20:07:35.415459+00:00"
+      "checkedAt": "2026-12-14T22:59:35.868648+00:00"
     },
     {
       "id": "60764692",
@@ -3134,7 +3134,7 @@
       "protein100": 6.0,
       "kcal100": 251.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60764692",
-      "checkedAt": "2026-12-13T20:07:50.004364+00:00"
+      "checkedAt": "2026-12-14T22:59:45.922639+00:00"
     },
     {
       "id": "60292736",
@@ -3147,7 +3147,7 @@
       "protein100": 1.1,
       "kcal100": 46.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60292736",
-      "checkedAt": "2026-12-13T20:07:33.151501+00:00"
+      "checkedAt": "2026-12-14T22:59:34.537028+00:00"
     },
     {
       "id": "61279222",
@@ -3160,7 +3160,7 @@
       "protein100": 2.5,
       "kcal100": 101.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279222",
-      "checkedAt": "2026-12-13T20:08:34.219444+00:00"
+      "checkedAt": "2026-12-14T23:00:12.674913+00:00"
     },
     {
       "id": "21107301",
@@ -3173,7 +3173,7 @@
       "protein100": 11.0,
       "kcal100": 242.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21107301",
-      "checkedAt": "2026-12-13T20:07:30.595059+00:00"
+      "checkedAt": "2026-12-14T22:59:33.708361+00:00"
     },
     {
       "id": "61233871",
@@ -3186,7 +3186,7 @@
       "protein100": 4.6,
       "kcal100": 157.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61233871",
-      "checkedAt": "2026-12-13T20:08:11.069486+00:00"
+      "checkedAt": "2026-12-14T22:59:57.470646+00:00"
     },
     {
       "id": "61278106",
@@ -3199,7 +3199,7 @@
       "protein100": 4.8,
       "kcal100": 134.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278106",
-      "checkedAt": "2026-12-13T20:08:31.256509+00:00"
+      "checkedAt": "2026-12-14T23:00:10.556732+00:00"
     },
     {
       "id": "61278116",
@@ -3212,7 +3212,7 @@
       "protein100": 1.4,
       "kcal100": 200.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61278116",
-      "checkedAt": "2026-12-13T20:08:31.502770+00:00"
+      "checkedAt": "2026-12-14T23:00:10.709275+00:00"
     },
     {
       "id": "60738896",
@@ -3225,7 +3225,7 @@
       "protein100": 5.8,
       "kcal100": 151.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60738896",
-      "checkedAt": "2026-12-13T20:07:43.517477+00:00"
+      "checkedAt": "2026-12-14T22:59:42.184665+00:00"
     },
     {
       "id": "60774071",
@@ -3238,7 +3238,7 @@
       "protein100": 0.8,
       "kcal100": 58.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60774071",
-      "checkedAt": "2026-12-13T20:07:51.375019+00:00"
+      "checkedAt": "2026-12-14T22:59:46.727243+00:00"
     },
     {
       "id": "61280843",
@@ -3251,7 +3251,7 @@
       "protein100": 19.7,
       "kcal100": 270.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61280843",
-      "checkedAt": "2026-12-13T20:08:37.777255+00:00"
+      "checkedAt": "2026-12-14T23:00:15.216485+00:00"
     },
     {
       "id": "61268598",
@@ -3264,7 +3264,7 @@
       "protein100": 1.3,
       "kcal100": 69.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268598",
-      "checkedAt": "2026-12-13T20:08:16.058886+00:00"
+      "checkedAt": "2026-12-14T23:00:00.408319+00:00"
     },
     {
       "id": "61268752",
@@ -3277,7 +3277,7 @@
       "protein100": 2.8,
       "kcal100": 93.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268752",
-      "checkedAt": "2026-12-13T20:08:17.857361+00:00"
+      "checkedAt": "2026-12-14T23:00:01.955721+00:00"
     },
     {
       "id": "61268246",
@@ -3290,7 +3290,7 @@
       "protein100": 3.7,
       "kcal100": 434.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268246",
-      "checkedAt": "2026-12-13T20:07:12.945223+00:00"
+      "checkedAt": "2026-12-14T22:59:59.130605+00:00"
     },
     {
       "id": "61268247",
@@ -3303,7 +3303,7 @@
       "protein100": 3.4,
       "kcal100": 435.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268247",
-      "checkedAt": "2026-12-13T20:07:12.913385+00:00"
+      "checkedAt": "2026-12-14T22:59:59.055844+00:00"
     },
     {
       "id": "60761298",
@@ -3316,7 +3316,7 @@
       "protein100": 8.8,
       "kcal100": 460.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60761298",
-      "checkedAt": "2026-12-13T20:07:49.147923+00:00"
+      "checkedAt": "2026-12-14T22:59:45.513863+00:00"
     },
     {
       "id": "61269776",
@@ -3329,7 +3329,7 @@
       "protein100": 12.5,
       "kcal100": 238.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269776",
-      "checkedAt": "2026-12-13T20:08:21.776198+00:00"
+      "checkedAt": "2026-12-14T23:00:04.300938+00:00"
     },
     {
       "id": "60733155",
@@ -3355,7 +3355,7 @@
       "protein100": 6.8,
       "kcal100": 143.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60082908",
-      "checkedAt": "2026-12-13T20:07:32.362685+00:00"
+      "checkedAt": "2026-12-14T22:59:34.356050+00:00"
     },
     {
       "id": "61268599",
@@ -3368,7 +3368,7 @@
       "protein100": 3.0,
       "kcal100": 347.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268599",
-      "checkedAt": "2026-12-13T20:08:16.666589+00:00"
+      "checkedAt": "2026-12-14T23:00:00.830376+00:00"
     },
     {
       "id": "21001053",
@@ -3381,7 +3381,7 @@
       "protein100": 1.5,
       "kcal100": 90.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21001053",
-      "checkedAt": "2026-12-13T20:07:25.551941+00:00"
+      "checkedAt": "2026-12-14T22:59:30.825584+00:00"
     },
     {
       "id": "61272766",
@@ -3394,7 +3394,7 @@
       "protein100": 3.4,
       "kcal100": 380.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61272766",
-      "checkedAt": "2026-12-13T20:08:27.134237+00:00"
+      "checkedAt": "2026-12-14T23:00:08.606727+00:00"
     },
     {
       "id": "60702448",
@@ -3407,7 +3407,7 @@
       "protein100": 6.3,
       "kcal100": 455.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60702448",
-      "checkedAt": "2026-12-13T20:07:38.567377+00:00"
+      "checkedAt": "2026-12-14T22:59:38.119833+00:00"
     },
     {
       "id": "60075850",
@@ -3420,7 +3420,7 @@
       "protein100": 1.5,
       "kcal100": 70.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60075850",
-      "checkedAt": "2026-12-13T20:07:32.600069+00:00"
+      "checkedAt": "2026-12-14T22:59:33.876695+00:00"
     },
     {
       "id": "60733316",
@@ -3446,7 +3446,7 @@
       "protein100": 8.7,
       "kcal100": 310.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61229019",
-      "checkedAt": "2026-12-13T20:08:08.109413+00:00"
+      "checkedAt": "2026-12-14T22:59:56.289143+00:00"
     },
     {
       "id": "61281179",
@@ -3459,7 +3459,7 @@
       "protein100": 5.1,
       "kcal100": 473.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61281179",
-      "checkedAt": "2026-12-13T20:08:38.474923+00:00"
+      "checkedAt": "2026-12-14T23:00:15.652813+00:00"
     },
     {
       "id": "60738897",
@@ -3472,7 +3472,7 @@
       "protein100": 7.4,
       "kcal100": 162.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60738897",
-      "checkedAt": "2026-12-13T20:07:43.784538+00:00"
+      "checkedAt": "2026-12-14T22:59:42.993886+00:00"
     },
     {
       "id": "61249853",
@@ -3485,7 +3485,7 @@
       "protein100": 5.9,
       "kcal100": 158.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61249853",
-      "checkedAt": "2026-12-13T20:08:12.181835+00:00"
+      "checkedAt": "2026-12-14T22:59:58.337812+00:00"
     },
     {
       "id": "61268740",
@@ -3498,7 +3498,7 @@
       "protein100": 2.3,
       "kcal100": 120.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268740",
-      "checkedAt": "2026-12-13T20:08:17.272249+00:00"
+      "checkedAt": "2026-12-14T23:00:01.090544+00:00"
     },
     {
       "id": "61219017",
@@ -3511,7 +3511,7 @@
       "protein100": 5.7,
       "kcal100": 453.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61219017",
-      "checkedAt": "2026-12-13T20:08:05.439376+00:00"
+      "checkedAt": "2026-12-14T22:59:54.708523+00:00"
     },
     {
       "id": "61268587",
@@ -3524,7 +3524,7 @@
       "protein100": 7.7,
       "kcal100": 208.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268587",
-      "checkedAt": "2026-12-13T20:08:14.500810+00:00"
+      "checkedAt": "2026-12-14T22:59:59.468015+00:00"
     },
     {
       "id": "61280842",
@@ -3537,7 +3537,7 @@
       "protein100": 12.1,
       "kcal100": 273.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61280842",
-      "checkedAt": "2026-12-13T20:08:37.281122+00:00"
+      "checkedAt": "2026-12-14T23:00:14.653875+00:00"
     },
     {
       "id": "60753632",
@@ -3550,7 +3550,7 @@
       "protein100": 7.3,
       "kcal100": 145.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60753632",
-      "checkedAt": "2026-12-13T20:07:46.432975+00:00"
+      "checkedAt": "2026-12-14T22:59:43.971005+00:00"
     },
     {
       "id": "60631158",
@@ -3563,7 +3563,7 @@
       "protein100": 3.6,
       "kcal100": 270.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60631158",
-      "checkedAt": "2026-12-13T20:07:37.306724+00:00"
+      "checkedAt": "2026-12-14T22:59:37.383291+00:00"
     },
     {
       "id": "61230784",
@@ -3576,7 +3576,7 @@
       "protein100": 8.2,
       "kcal100": 412.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61230784",
-      "checkedAt": "2026-12-13T20:08:09.504278+00:00"
+      "checkedAt": "2026-12-14T22:59:56.587519+00:00"
     },
     {
       "id": "61268742",
@@ -3589,7 +3589,7 @@
       "protein100": 1.8,
       "kcal100": 79.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61268742",
-      "checkedAt": "2026-12-13T20:08:17.711378+00:00"
+      "checkedAt": "2026-12-14T23:00:01.540126+00:00"
     },
     {
       "id": "60941719",
@@ -3615,7 +3615,7 @@
       "protein100": 19.8,
       "kcal100": 251.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61233495",
-      "checkedAt": "2026-12-13T20:08:10.528763+00:00"
+      "checkedAt": "2026-12-14T22:59:56.808586+00:00"
     },
     {
       "id": "61233615",
@@ -3628,7 +3628,7 @@
       "protein100": 24.5,
       "kcal100": 232.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61233615",
-      "checkedAt": "2026-12-13T20:08:10.870193+00:00"
+      "checkedAt": "2026-12-14T22:59:57.265535+00:00"
     },
     {
       "id": "60917049",
@@ -3641,7 +3641,7 @@
       "protein100": 0.8,
       "kcal100": 54.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60917049",
-      "checkedAt": "2026-12-13T20:07:57.205564+00:00"
+      "checkedAt": "2026-12-14T22:59:49.716367+00:00"
     },
     {
       "id": "61279263",
@@ -3654,7 +3654,7 @@
       "protein100": 7.1,
       "kcal100": 149.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279263",
-      "checkedAt": "2026-12-13T20:08:36.076769+00:00"
+      "checkedAt": "2026-12-14T23:00:13.864130+00:00"
     },
     {
       "id": "61279265",
@@ -3667,7 +3667,7 @@
       "protein100": 6.0,
       "kcal100": 141.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279265",
-      "checkedAt": "2026-12-13T20:08:36.614798+00:00"
+      "checkedAt": "2026-12-14T23:00:14.432985+00:00"
     },
     {
       "id": "61273033",
@@ -3680,7 +3680,7 @@
       "protein100": 5.5,
       "kcal100": 138.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273033",
-      "checkedAt": "2026-12-13T20:08:28.830597+00:00"
+      "checkedAt": "2026-12-14T23:00:08.929560+00:00"
     },
     {
       "id": "61273834",
@@ -3693,7 +3693,7 @@
       "protein100": 9.4,
       "kcal100": 338.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273834",
-      "checkedAt": "2026-12-13T20:08:29.588141+00:00"
+      "checkedAt": "2026-12-14T23:00:09.999695+00:00"
     },
     {
       "id": "61273832",
@@ -3706,7 +3706,7 @@
       "protein100": 8.8,
       "kcal100": 323.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61273832",
-      "checkedAt": "2026-12-13T20:08:29.722766+00:00"
+      "checkedAt": "2026-12-14T23:00:10.075167+00:00"
     },
     {
       "id": "60605188",
@@ -3732,7 +3732,7 @@
       "protein100": 3.7,
       "kcal100": 140.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60738792",
-      "checkedAt": "2026-12-13T20:07:43.165622+00:00"
+      "checkedAt": "2026-12-14T22:59:41.871005+00:00"
     },
     {
       "id": "61218659",
@@ -3745,7 +3745,7 @@
       "protein100": 4.3,
       "kcal100": 120.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218659",
-      "checkedAt": "2026-12-13T20:08:03.735126+00:00"
+      "checkedAt": "2026-12-14T22:59:53.124512+00:00"
     },
     {
       "id": "60724534",
@@ -3758,7 +3758,7 @@
       "protein100": 11.0,
       "kcal100": 275.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60724534",
-      "checkedAt": "2026-12-13T20:07:39.687467+00:00"
+      "checkedAt": "2026-12-14T22:59:39.542156+00:00"
     },
     {
       "id": "60784802",
@@ -3771,7 +3771,7 @@
       "protein100": 4.4,
       "kcal100": 497.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60784802",
-      "checkedAt": "2026-12-13T20:07:52.984263+00:00"
+      "checkedAt": "2026-12-14T22:59:47.636603+00:00"
     },
     {
       "id": "60769931",
@@ -3784,7 +3784,7 @@
       "protein100": 5.9,
       "kcal100": 541.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60769931",
-      "checkedAt": "2026-12-13T20:07:50.930909+00:00"
+      "checkedAt": "2026-12-14T22:59:46.419734+00:00"
     },
     {
       "id": "60714197",
@@ -3797,7 +3797,7 @@
       "protein100": 6.7,
       "kcal100": 155.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60714197",
-      "checkedAt": "2026-12-13T20:07:39.581700+00:00"
+      "checkedAt": "2026-12-14T22:59:39.147864+00:00"
     },
     {
       "id": "61229611",
@@ -3810,7 +3810,7 @@
       "protein100": 8.3,
       "kcal100": 124.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61229611",
-      "checkedAt": "2026-12-13T20:08:08.671182+00:00"
+      "checkedAt": "2026-12-14T22:59:56.179636+00:00"
     },
     {
       "id": "60744671",
@@ -3823,7 +3823,7 @@
       "protein100": 10.6,
       "kcal100": 263.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60744671",
-      "checkedAt": "2026-12-13T20:07:44.992600+00:00"
+      "checkedAt": "2026-12-14T22:59:42.686227+00:00"
     },
     {
       "id": "60779900",
@@ -3836,7 +3836,7 @@
       "protein100": 13.7,
       "kcal100": 213.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60779900",
-      "checkedAt": "2026-12-13T20:07:52.305581+00:00"
+      "checkedAt": "2026-12-14T22:59:46.946199+00:00"
     },
     {
       "id": "61269798",
@@ -3849,7 +3849,7 @@
       "protein100": 12.7,
       "kcal100": 262.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269798",
-      "checkedAt": "2026-12-13T20:08:23.213537+00:00"
+      "checkedAt": "2026-12-14T23:00:05.037676+00:00"
     },
     {
       "id": "60758877",
@@ -3862,7 +3862,7 @@
       "protein100": 10.6,
       "kcal100": 225.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60758877",
-      "checkedAt": "2026-12-13T20:07:47.591867+00:00"
+      "checkedAt": "2026-12-14T22:59:44.404430+00:00"
     },
     {
       "id": "61279254",
@@ -3875,7 +3875,7 @@
       "protein100": 1.4,
       "kcal100": 93.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279254",
-      "checkedAt": "2026-12-13T20:08:35.565190+00:00"
+      "checkedAt": "2026-12-14T23:00:13.634188+00:00"
     },
     {
       "id": "61279252",
@@ -3888,7 +3888,7 @@
       "protein100": 3.0,
       "kcal100": 141.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279252",
-      "checkedAt": "2026-12-13T20:08:34.899998+00:00"
+      "checkedAt": "2026-12-14T23:00:13.093085+00:00"
     },
     {
       "id": "21052721",
@@ -3901,7 +3901,7 @@
       "protein100": 3.2,
       "kcal100": 361.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21052721",
-      "checkedAt": "2026-12-13T20:07:26.284218+00:00"
+      "checkedAt": "2026-12-14T22:59:31.373196+00:00"
     },
     {
       "id": "61218980",
@@ -3914,7 +3914,7 @@
       "protein100": 6.0,
       "kcal100": 467.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61218980",
-      "checkedAt": "2026-12-13T20:08:04.282411+00:00"
+      "checkedAt": "2026-12-14T22:59:53.505185+00:00"
     },
     {
       "id": "60758878",
@@ -3927,7 +3927,7 @@
       "protein100": 12.1,
       "kcal100": 225.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp60758878",
-      "checkedAt": "2026-12-13T20:07:48.344721+00:00"
+      "checkedAt": "2026-12-14T22:59:44.840016+00:00"
     },
     {
       "id": "61269471",
@@ -3940,7 +3940,7 @@
       "protein100": 3.6,
       "kcal100": 47.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269471",
-      "checkedAt": "2026-12-13T20:08:18.804382+00:00"
+      "checkedAt": "2026-12-14T23:00:02.169888+00:00"
     },
     {
       "id": "21099842",
@@ -3953,7 +3953,7 @@
       "protein100": 14.0,
       "kcal100": 235.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21099842",
-      "checkedAt": "2026-12-13T20:07:30.863339+00:00"
+      "checkedAt": "2026-12-14T22:59:33.390606+00:00"
     },
     {
       "id": "21059817",
@@ -3966,7 +3966,7 @@
       "protein100": 5.2,
       "kcal100": 62.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp21059817",
-      "checkedAt": "2026-12-13T20:07:28.104127+00:00"
+      "checkedAt": "2026-12-14T22:59:32.194865+00:00"
     },
     {
       "id": "61269774",
@@ -3979,7 +3979,7 @@
       "protein100": 10.5,
       "kcal100": 223.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61269774",
-      "checkedAt": "2026-12-13T20:08:21.063854+00:00"
+      "checkedAt": "2026-12-14T23:00:04.024949+00:00"
     },
     {
       "id": "61279250",
@@ -3992,7 +3992,7 @@
       "protein100": 3.4,
       "kcal100": 117.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61279250",
-      "checkedAt": "2026-12-13T20:08:34.820415+00:00"
+      "checkedAt": "2026-12-14T23:00:12.607069+00:00"
     },
     {
       "id": "61235159",
@@ -4005,7 +4005,7 @@
       "protein100": 12.6,
       "kcal100": 311.0,
       "sourceUrl": "https://www.marksandspencer.com/food/products/p/fdp61235159",
-      "checkedAt": "2026-12-13T20:08:11.597132+00:00"
+      "checkedAt": "2026-12-14T22:59:57.795316+00:00"
     },
     {
       "id": "60733152",
