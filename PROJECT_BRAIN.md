@@ -1,3 +1,12 @@
+## Next app update — CGM provider migration (pending)
+
+- Add FreeStyle Libre support alongside historical Dexcom ONE+ data, with Libre 3 and Libre 2 Plus supported as selectable sensor models.
+- Make the active CGM provider/model and actual changeover date explicit in the signed-in app. Confirm both before switching the active status; do not infer them from a prescription request.
+- Preserve existing Dexcom Clarity reports, raw CSV history, comparisons, and meal logs. Adapt the three-file review workflow to the selected provider (provider report PDF, raw glucose CSV, ICR Meal Dashboard CSV), checking source-specific exports and units against real samples first. Label source and coverage, including mixed-provider periods; do not silently combine or duplicate glucose data.
+- Verify any Nightscout/live connection against the selected sensor source before claiming live support; retain manual entry and stale-reading safeguards.
+- Keep historical reviews unchanged and do not change insulin dose logic, targets, cloud sync or existing safety rules. Apply normal release/backup/verification gates when implementing this work.
+- This is a queued development requirement, not an implemented or published app release.
+
 ## Release v2.11.2 · 13 December 2026
 
 Published the 13 December three-file CGM review in app v2.11.2. The Clarity summary stays separate from a sensitivity check for the user-identified 3 December overnight sensor failure. Meal-log mismatches and incomplete coverage are explicit. No dosing logic changed. Rollback branch `backup/pre-v2.11.2-dec13-review`. Raw exports remain private in Drive.
