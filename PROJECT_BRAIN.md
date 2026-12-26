@@ -1,3 +1,7 @@
+## Release v2.11.4 · 26 December 2026
+
+Follow-up to v2.11.3: the compact CGM navigation now invokes the existing refresh button rather than a function outside its scope. Opening the CGM tab refreshes every live panel; unavailable data is not shown as zero. The uploaded review remains unchanged. No dose or data-storage changes. Rollback: `backup/pre-v2.11.4-cgm-navigation`.
+
 ## Release v2.11.3 · 26 December 2026
 
 Refreshed every dated CGM review section from the 90-day three-file review, with a single aggregate snapshot supporting the latest summary, goal references, learnt evidence, timeline and version. Live Nightscout cards refresh together on open/reconnect/resume and clearly report unavailable or stale history rather than displaying placeholder zeros. Historical review entries remain unchanged. The standard three-file review protocol is explicit in the UI. No insulin calculation, treatment setting, or Supabase data/schema change. Raw medical files remain private. Rollback: `backup/pre-v2.11.3-dec26-review`.
@@ -28,8 +32,8 @@ Every published version must receive a rollback branch, private source-review ar
 This repository is the authoritative source for Darren's personal CGM/meal-analysis app. A fresh developer or AI agent should be able to continue the project from this repository without relying on an old chat thread.
 
 ## Current production state
-- The 26 Dec 2026 production review is app v2.11.3. Dated uploaded aggregate metrics and live Nightscout remain separate; the known 3 Dec sensor-failure interval has separate sensitivity results. The review is not a dosing recommendation.
-- Current production release: v2.11.3.
+- The 26 Dec 2026 production review is app v2.11.4. Dated uploaded aggregate metrics and live Nightscout remain separate; the known 3 Dec sensor-failure interval has separate sensitivity results. The review is not a dosing recommendation.
+- Current production release: v2.11.4.
 - Live app entry point: `index.html` on `main` via GitHub Pages.
 - `smart-meal.html` contains the Smart Meal Assistant test/standalone implementation.
 - Supabase is the cloud source of truth for meal and food-library data when signed in.
